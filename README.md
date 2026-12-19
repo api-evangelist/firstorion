@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Firstorion is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+First Orion provides branded calling and messaging solutions that enable businesses to display their brand name, logo, and call reason on outbound calls, improving trust and answer rates. Their platform also offers secure RCS messaging with rich media, two‑way interactions, and STIR/SHAKEN authentication to protect against spam and fraud. Serving enterprises of all sizes, First Orion helps increase customer engagement, verify identity, and comply with industry standards such as ISO/IEC 27001:2022.
 
-**Areas:** Company
+**Areas:** Company · Communications · Telephony · Messaging · Security
 
 ## Firstorion on APIs.io
 
@@ -86,15 +86,28 @@ Authentication, trust centre, and vulnerability disclosure.
 
 - [Firstorion Domain Security](https://apis.io/security/firstorion/firstorion-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Firstorion Plans Pricing](https://apis.io/plans/firstorion/firstorion-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://firstorion.com/)
+- [Website](https://firstorion.com)
+- [Documentation](https://developer.firstorion.com/)
+- [Getting started](https://firstorion.com/get-started/?target=enterprise-form)
+- [API reference](https://developer.firstorion.com/firstorion-public/reference/getting-started)
+- [Blog](https://firstorion.com/blog/spam-vs-scam)
+- [Terms of service](https://firstorion.com/legal/terms-of-use)
+- [Privacy policy](https://firstorion.com/legal/privacy-policy)
+- [Status](https://status.firstorion.com/)
 
 ## API Evangelist rating
 
-**Kin Score 2.6** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 2.6** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
